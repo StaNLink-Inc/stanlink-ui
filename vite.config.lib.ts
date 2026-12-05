@@ -15,7 +15,15 @@ export default defineConfig({
       fileName: () => 'index.js',
     },
     rollupOptions: {
-      external: ['react', 'react-dom', '@mui/material', '@mui/icons-material', '@emotion/react', '@emotion/styled'],
+      // Regexes so subpath imports (@mui/material/Accordion, react/jsx-runtime,
+      // @mui/x-date-pickers/DatePicker, ...) stay external instead of being
+      // bundled into dist, which shipped a second copy of React/MUI internals.
+      external: [
+        /^react($|\/)/,
+        /^react-dom($|\/)/,
+        /^@mui\//,
+        /^@emotion\//,
+      ],
       output: {
         globals: {
           react: 'React',

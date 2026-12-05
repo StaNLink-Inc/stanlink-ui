@@ -67,7 +67,7 @@ export const MegaMenu: React.FC<MegaMenuProps> = ({ label, sections }) => {
           <MegaMenuDropdown>
             <Grid container spacing={3}>
               {sections.map((section, idx) => (
-                <Grid item xs={12} sm={6} md={3} key={idx}>
+                <Grid size={{ xs: 12, sm: 6, md: 3 }} key={idx}>
                   <Typography variant="overline" color="text.secondary" sx={{ mb: 1, display: 'block' }}>
                     {section.title}
                   </Typography>

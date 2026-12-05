@@ -1,10 +1,6 @@
 import React from 'react';
 import { Box, Container, Grid, Typography, Link, IconButton, Divider } from '@mui/material';
 import { StaNLinkGraphic } from './StaNLinkGraphic';
-import FacebookIcon from '@mui/icons-material/Facebook';
-import TwitterIcon from '@mui/icons-material/Twitter';
-import LinkedInIcon from '@mui/icons-material/LinkedIn';
-import GitHubIcon from '@mui/icons-material/GitHub';
 
 export interface FooterLink {
   label: string;
@@ -42,7 +38,7 @@ export const Footer: React.FC<FooterProps> = ({
       <Container maxWidth="lg" sx={{ position: 'relative', zIndex: 1 }}>
         <Grid container spacing={4}>
           {sections.map((section, index) => (
-            <Grid item xs={12} sm={6} md={3} key={index}>
+            <Grid size={{ xs: 12, sm: 6, md: 3 }} key={index}>
               <Typography variant="h6" gutterBottom fontWeight="bold">
                 {section.title}
               </Typography>

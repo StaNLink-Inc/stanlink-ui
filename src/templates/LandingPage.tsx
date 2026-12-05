@@ -7,6 +7,8 @@ import TrendingUpIcon from '@mui/icons-material/TrendingUp';
 import SecurityIcon from '@mui/icons-material/Security';
 import SpeedIcon from '@mui/icons-material/Speed';
 import CheckCircleIcon from '@mui/icons-material/CheckCircle';
+import TwitterIcon from '@mui/icons-material/Twitter';
+import GitHubIcon from '@mui/icons-material/GitHub';
 
 export interface LandingPageProps {
   heroTitle?: string;
@@ -104,7 +106,7 @@ export const LandingPage: React.FC<LandingPageProps> = ({
           </Box>
           
           <Grid container spacing={6} alignItems="center">
-            <Grid item xs={12} md={6}>
+            <Grid size={{ xs: 12, md: 6 }}>
               <Chip label="🚀 Now Live" color="primary" sx={{ mb: 3 }} />
               <Typography variant="h1" sx={{ fontSize: { xs: '2.5rem', md: '4rem' }, fontWeight: 900, color: 'white', mb: 3, lineHeight: 1.1 }}>
                 {heroTitle}
@@ -122,7 +124,7 @@ export const LandingPage: React.FC<LandingPageProps> = ({
               </Box>
             </Grid>
             
-            <Grid item xs={12} md={6}>
+            <Grid size={{ xs: 12, md: 6 }}>
               <Box sx={{ position: 'relative', height: 400, display: { xs: 'none', md: 'block' } }}>
                 <Box sx={{ 
                   position: 'absolute', 
@@ -155,7 +157,7 @@ export const LandingPage: React.FC<LandingPageProps> = ({
         
         <Grid container spacing={4}>
           {features.map((feature, index) => (
-            <Grid item xs={12} md={4} key={index}>
+            <Grid size={{ xs: 12, md: 4 }} key={index}>
               <Card sx={{ height: '100%', textAlign: 'center', p: 3, transition: 'transform 0.3s', '&:hover': { transform: 'translateY(-8px)' } }}>
                 <Box sx={{ color: 'primary.main', mb: 2 }}>
                   {feature.icon}
@@ -184,7 +186,7 @@ export const LandingPage: React.FC<LandingPageProps> = ({
           
           <Grid container spacing={4} justifyContent="center">
             {pricingPlans.map((plan, index) => (
-              <Grid item xs={12} sm={6} md={4} key={index}>
+              <Grid size={{ xs: 12, sm: 6, md: 4 }} key={index}>
                 <Card sx={{ 
                   height: '100%', 
                   p: 4, 
@@ -233,7 +235,7 @@ export const LandingPage: React.FC<LandingPageProps> = ({
         
         <Grid container spacing={4}>
           {testimonials.map((testimonial, index) => (
-            <Grid item xs={12} md={4} key={index}>
+            <Grid size={{ xs: 12, md: 4 }} key={index}>
               <Card sx={{ height: '100%', p: 3 }}>
                 <CardContent>
                   <Typography variant="body1" sx={{ mb: 3, fontStyle: 'italic' }}>
@@ -310,10 +312,10 @@ export const LandingPage: React.FC<LandingPageProps> = ({
             ],
           },
         ]}
-        socialLinks={{
-          twitter: 'https://twitter.com',
-          github: 'https://github.com',
-        }}
+        socialProviders={[
+          { name: 'Twitter', icon: <TwitterIcon fontSize="small" />, href: 'https://twitter.com' },
+          { name: 'GitHub', icon: <GitHubIcon fontSize="small" />, href: 'https://github.com' },
+        ]}
       />
     </Box>
   );

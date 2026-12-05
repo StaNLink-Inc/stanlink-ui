@@ -2,7 +2,6 @@ import React from 'react';
 import { Box, TextField, Button, Typography, Checkbox, FormControlLabel, Link, Backdrop, Snackbar, Alert, Divider, IconButton } from '@mui/material';
 import GoogleIcon from '@mui/icons-material/Google';
 import GitHubIcon from '@mui/icons-material/GitHub';
-import TelegramIcon from '@mui/icons-material/Telegram';
 
 export interface AuthPageProps {
   onLogin?: (email: string, password: string, remember: boolean) => void;
@@ -40,7 +39,6 @@ export const AuthPage: React.FC<AuthPageProps> = ({
   const [email, setEmail] = React.useState('');
   const [password, setPassword] = React.useState('');
   const [confirmPassword, setConfirmPassword] = React.useState('');
-  const [name, setName] = React.useState('');
   const [remember, setRemember] = React.useState(false);
 
   
@@ -80,7 +78,6 @@ export const AuthPage: React.FC<AuthPageProps> = ({
 
   const isSignUp = currentView === 'signup';
   const isForgot = currentView === 'forgot';
-  const isReset = currentView === 'reset';
 
   const handleLoginSubmit = (e: React.FormEvent) => {
     e.preventDefault();

@@ -1,5 +1,5 @@
 import React from 'react';
-import { Box, TextField, Button, Typography, Paper, useMediaQuery, useTheme } from '@mui/material';
+import { Box, Button, Paper, useMediaQuery, useTheme } from '@mui/material';
 import { Stepper, Step, StepLabel } from '../stories/Stepper';
 import { MobileStepper } from '../stories/MobileStepper';
 import KeyboardArrowLeft from '@mui/icons-material/KeyboardArrowLeft';

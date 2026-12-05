@@ -1,4 +1,3 @@
-import React from 'react';
 import MuiAutocomplete from '@mui/material/Autocomplete';
 import type { AutocompleteProps as MuiAutocompleteProps } from '@mui/material/Autocomplete';
 
